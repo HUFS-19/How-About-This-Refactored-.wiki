@@ -20,9 +20,9 @@
       <a href="https://github.com/HUFS-19/How-About-This-Refactored-/wiki/Daily%E2%80%901%EC%9B%94-10%EC%9D%BC">1월 10일</a>
     </li>
   </ul>
-<h1>RULE</h1>
+<h1>:page_facing_up:RULE</h1>
 <details>
-  <summary>:page_facing_up:Template</summary>
+  <summary>Templates</summary>
   <ul>
     <li>
       <a href="https://github.com/HUFS-19/How-About-This-Refactored-/wiki/Discussion-Template">Discussion Tamplate</a>
