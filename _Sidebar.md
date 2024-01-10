@@ -26,7 +26,7 @@
       <a href="https://github.com/HUFS-19/How-About-This-Refactored-/wiki/Discussion-Template">Discussion Tamplate</a>
     </li>
     <li>
-      <a href="">Daily Scrum Tamplate</a>
+      <a href="https://github.com/HUFS-19/How-About-This-Refactored-/wiki/Daily-Scrum-Template">Daily Scrum Tamplate</a>
     </li>
   </ul>
 </details>
