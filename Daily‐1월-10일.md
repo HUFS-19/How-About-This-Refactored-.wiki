@@ -9,9 +9,7 @@
 
 - 오늘 할 일
 
-  * redux-toolkit docs 읽으며 대충이라도 이해해보기?
-  * typescript + redux-toolkit 파일 구조 이해 + upload 페이지 마이그레이션 도전
-  * redux + flux 패턴 학습
+  * redux-toolkit docs에 TypeScript Quick Start 정독
  
 - 간단한 이슈 혹은 오늘의 한마디  
 
