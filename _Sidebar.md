@@ -23,7 +23,7 @@
   <summary>:page_facing_up:Template</summary>
   <ul>
     <li>
-      <a href="">Discussion Tamplate</a>
+      <a href="https://github.com/HUFS-19/How-About-This-Refactored-/wiki/Discussion-Template">Discussion Tamplate</a>
     </li>
     <li>
       <a href="">Daily Scrum Tamplate</a>
