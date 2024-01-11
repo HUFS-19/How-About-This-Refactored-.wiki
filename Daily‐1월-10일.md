@@ -19,10 +19,11 @@
 
 - 어제 한 일
 
-  *
+  * chatGPT와 함께 typescipt 변환 예제 확인하기
+
 - 오늘 할 일
 
-  *
+  * redux toolkit 공부 + redux Counter 예제 실행 
 
 - 간단한 이슈 혹은 오늘의 한마디
 
