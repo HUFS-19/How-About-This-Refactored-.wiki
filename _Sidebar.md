@@ -15,6 +15,9 @@
     <li>
       <a href="https://github.com/HUFS-19/How-About-This-Refactored-/wiki/1%EC%9B%94-22%EC%9D%BC">1월 22일</a>
     </li>
+    <li>
+      <a href="<https://github.com/HUFS-19/How-About-This-Refactored-/wiki/1%EC%9B%94-24%EC%9D%BC">1월 24일</a>
+    </li>
   </ul>
 
   <h3>:orange_book:Daily Scrum</h3>
