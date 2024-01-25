@@ -10,9 +10,6 @@
       <a href="https://github.com/HUFS-19/How-About-This-Refactored-/wiki/1%EC%9B%94-8%EC%9D%BC">1월 8일</a>
     </li>
     <li>
-      <a href="https://github.com/HUFS-19/How-About-This-Refactored-/wiki/1%EC%9B%94-9%EC%9D%BC">1월 9일</a>
-    </li>
-    <li>
       <a href="https://github.com/HUFS-19/How-About-This-Refactored-/wiki/1%EC%9B%94-22%EC%9D%BC">1월 22일</a>
     </li>
     <li>
@@ -22,6 +19,9 @@
 
   <h3>:orange_book:Daily Scrum</h3>
   <ul>
+    <li>
+      <a href="https://github.com/HUFS-19/How-About-This-Refactored-/wiki/1%EC%9B%94-9%EC%9D%BC">1월 9일</a>
+    </li>
     <li>
       <a href="https://github.com/HUFS-19/How-About-This-Refactored-/wiki/Daily%E2%80%901%EC%9B%94-10%EC%9D%BC">1월 10일</a>
     </li>
