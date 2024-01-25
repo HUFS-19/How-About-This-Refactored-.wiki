@@ -28,6 +28,12 @@
     <li>
       <a href="https://github.com/HUFS-19/How-About-This-Refactored-/wiki/1%EC%9B%94-15%EC%9D%BC">1월 15일</a>
     </li>
+    <li>
+      <a href="https://github.com/HUFS-19/How-About-This-Refactored-/wiki/1%EC%9B%94-15%EC%9D%BC">1월 23일</a>
+    </li>
+    <li>
+      <a href="https://github.com/HUFS-19/How-About-This-Refactored-/wiki/1%EC%9B%94-24%EC%9D%BC-(daily-scrum)">1월 24일</a>
+    </li>
   </ul>
 <h1>:page_facing_up:RULE</h1>
 <details>
