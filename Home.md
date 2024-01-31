@@ -53,3 +53,6 @@
 
 - 백엔드 관련
   - nodeJS로 작성된 코드를 JAVA로 변환한다.
+
+## 📋 API 명세서
+[API 명세서](https://docs.google.com/spreadsheets/d/1o5oWC5IQP1jBZG_Xyrbm-Mfwm49D5sYScsgwrh4QtmU/edit#gid=0)
